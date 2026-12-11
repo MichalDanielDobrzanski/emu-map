@@ -1,7 +1,7 @@
 # emu-map
 
 > **Moved.** This repo is archived. The tool now lives in
-> [mobile-tools](https://github.com/MichalDanielDobrzanski/mobile-tools/tree/main/emu-map).
+> [mobile-tools](https://github.com/MichalDanielDobrzanski/mobile-tools/tree/main/emulate-location).
 
 Click on a map, and your Android emulator is there. Instantly.
 
